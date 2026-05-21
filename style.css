@@ -1,0 +1,28 @@
+.section{
+    display:none;
+}
+
+table{
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+table th{
+    background:#0ea5e9;
+    color:white;
+}
+
+ul{
+    padding-left:20px;
+}
+
+ul li{
+    margin-bottom:12px;
+}
